@@ -59,4 +59,4 @@ After
 ```
 
 #### FlexBox
-Flexbox class names have been renamed. Please refer to the [https://www.primefaces.org/primeflex/](documentation) for details.
+Flexbox classes names have been reimplemented. Please refer to the [https://www.primefaces.org/primeflex/](documentation) for details.
