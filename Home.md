@@ -19,7 +19,7 @@ Next step is adding the primeflex.css to your application to include all utiliti
 
 ###### angular.json
 
-```
+```json
 
 "styles": [
     "src/styles.scss",
@@ -32,7 +32,7 @@ PrimeFlex is a lightweight library still if you have an application such as one 
 
 ###### angular.json
 
-```
+```json
 
 "styles": [
     "src/styles.scss",
@@ -66,7 +66,7 @@ There are two ways to use these variables, one option is getting the source code
 
 **_overrides.scss**
 
-```
+```scss
 
 $sm:640px;
 $md:720px;
@@ -75,7 +75,7 @@ $xl:1080px;
 
 ```
 
-```
+```json
 
 "styles": [
     "src/styles.scss",
