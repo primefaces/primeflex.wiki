@@ -1,3 +1,5 @@
+# Documentation
+
 ##### Getting Started
 
 The display classes use the p-d-{value} format and p-d-{breakpoint}-{value} format for responsive design.
@@ -24,7 +26,7 @@ Breakpoints define how the display property should be defined depending on the s
 
 ##### Examples
 
-```
+```HTML
 
 <div class="p-d-inline">Displayed as inline.</div>
 <div class="p-d-flex">Displayed as a flexbox container.</div>
@@ -39,3 +41,4 @@ Breakpoints define how the display property should be defined depending on the s
 ##### Customization
 
 A custom build with different values can be obtained from [PrimeFlex](https://github.com/primefaces/primeflex) using the _variables.scss file.
+
