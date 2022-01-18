@@ -3,7 +3,7 @@ PrimeFlex V2.0
 
 PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeNG.
 
-##### Download
+## Download
 
 PrimeFlex is available at [npm](https://www.npmjs.com/package/primeflex), if you have an existing application begin with the installation first.
 
@@ -13,11 +13,11 @@ npm install primeflex --save
 
 ```
 
-##### Import
+### Import
 
 Next step is adding the primeflex.css to your application to include all utilities. If you prefer to pick the utilities, move to next step instead.
 
-###### angular.json
+##### angular.json
 
 ```json
 
@@ -30,7 +30,7 @@ Next step is adding the primeflex.css to your application to include all utiliti
 
 PrimeFlex is a lightweight library still if you have an application such as one based on angular-cli that is able to import scss then you will be able to pick the utilities you need to make the app bundle even smaller.
 
-###### angular.json
+##### angular.json
 
 ```json
 
@@ -48,7 +48,7 @@ PrimeFlex is a lightweight library still if you have an application such as one 
 
 ```
 
-##### Variables
+### Variables
 
 | Variable | Description | Default |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ $xl:1080px;
 
 The display classes use the p-d-{value} format and p-d-{breakpoint}-{value} format for responsive design.
 
-##### Values
+### Values
 
 Value field can be one of the following options.
 
@@ -108,7 +108,7 @@ Value field can be one of the following options.
 -   flex
 -   inline-flex
 
-##### Breakpoint
+### Breakpoint
 
 Breakpoints define how the display property should be defined depending on the screen size. Design is mobile first so smaller values can also apply to larger values e.g. md also applies to lg or xl if they are not explicitly defined.
 
@@ -117,7 +117,7 @@ Breakpoints define how the display property should be defined depending on the s
 -   **lg**: large screens e.g. notebooks
 -   **xl**: larger screens .e.g monitors
 
-##### Examples
+### Examples
 
 ```HTML
 
@@ -131,7 +131,7 @@ Breakpoints define how the display property should be defined depending on the s
 
 ```
 
-##### Customization
+### Customization
 
 A custom build with different values can be obtained from [PrimeFlex](https://github.com/primefaces/primeflex) using the _variables.scss file.
 
@@ -145,7 +145,7 @@ Elevation is added to an element using the ```.p-shadow-{level}``` class.
 
 ```
 
-##### Levels
+#### Levels
 
 There are 24 depths available varying from 1 to 24.
 
