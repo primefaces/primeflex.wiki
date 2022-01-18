@@ -1,5 +1,3 @@
-PrimeFlex V2.0
-=========
 
 PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeNG.
 
@@ -17,36 +15,9 @@ npm install primeflex --save
 
 Next step is adding the primeflex.css to your application to include all utilities. If you prefer to pick the utilities, move to next step instead.
 
-##### angular.json
-
-```json
-
-"styles": [
-    "src/styles.scss",
-    "./node_modules/primeflex/primeflex.css"
-],
-
-```
 
 PrimeFlex is a lightweight library still if you have an application such as one based on angular-cli that is able to import scss then you will be able to pick the utilities you need to make the app bundle even smaller.
 
-##### angular.json
-
-```json
-
-"styles": [
-    "src/styles.scss",
-    "./node_modules/primeflex/src/_variables.scss",
-    "./node_modules/primeflex/src/_grid.scss",
-    "./node_modules/primeflex/src/_formlayout.scss",
-    "./node_modules/primeflex/src/_display.scss",
-    "./node_modules/primeflex/src/_text.scss",
-    "./node_modules/primeflex/src/flexbox/_flexbox.scss",
-    "./node_modules/primeflex/src/_spacing.scss",
-    "./node_modules/primeflex/src/_elevation.scss"
-],
-
-```
 
 ### Variables
 
@@ -72,23 +43,6 @@ $sm:640px;
 $md:720px;
 $lg:960px;
 $xl:1080px;
-
-```
-
-```json
-
-"styles": [
-    "src/styles.scss",
-    "src/_overrides.scss",
-    "./node_modules/primeflex/src/_variables.scss",
-    "./node_modules/primeflex/src/_grid.scss",
-    "./node_modules/primeflex/src/_formlayout.scss",
-    "./node_modules/primeflex/src/_display.scss",
-    "./node_modules/primeflex/src/_text.scss",
-    "./node_modules/primeflex/src/flexbox/_flexbox.scss",
-    "./node_modules/primeflex/src/_spacing.scss",
-    "./node_modules/primeflex/src/_elevation.scss"
-],
 
 ```
 
