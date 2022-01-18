@@ -1,5 +1,5 @@
 
-PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeNG.
+PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeNG, PrimeReact and PrimeVue.
 
 ## Download
 
@@ -7,7 +7,7 @@ PrimeFlex is available at [npm](https://www.npmjs.com/package/primeflex), if yo
 
 ```
 
-npm install primeflex --save
+npm install primeflex@2.0.0 --save
 
 ```
 
