@@ -1,25 +1,34 @@
 
-PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeNG, PrimeReact and PrimeVue.
+
+>PrimeFlex v3 has replaced v2 with a brand new api, as a result v2 is not maintained anymore. Migration to v3 is highly recommended to benefit from integration with Prime UI libraries with CSS variables, ability to use PrimeBlocks along with the various new utilities.
+
+PrimeFlex is a CSS utility library featuring various helpers such as a grid system, flexbox, spacing, elevation and more. Although it is not required, it is highly recommended to add PrimeFlex as it is likely to need such utilities when developing applications with PrimeFaces, PrimeNG, PrimeReact and PrimeVue.
 
 ## Download
 
 PrimeFlex is available at [npm](https://www.npmjs.com/package/primeflex), if you have an existing application begin with the installation first.
 
 ```
-
 npm install primeflex@2.0.0 --save
-
 ```
 
 ### Import
 
-Next step is adding the primeflex.css to your application to include all utilities. If you prefer to pick the utilities, move to next step instead.
+Next step is adding the primeflex.css to your application to include all utilities. This step depends on your development environment, it can either be included with a link tag or if your project supports bundling css from node_modules, the library can be included with an import statement as well e.g.
 
+**CDN**
+```html
+<link rel="stylesheet" href="https://unpkg.com/primeflex@2.0.0/primeflex.css">
+```
 
-PrimeFlex is a lightweight library still if you have an application such as one based on angular-cli that is able to import scss then you will be able to pick the utilities you need to make the app bundle even smaller.
-
+**Bundler**
+```js
+import 'primeflex/primeflex.css';
+```
 
 ### Variables
+
+Sass variables are used to customize the certain values like breakpoints. Note that, the library needs to be cloned from GitHub and build from source to be able to utilize the new variables.
 
 | Variable | Description | Default |
 | --- | --- | --- |
@@ -33,21 +42,7 @@ PrimeFlex is a lightweight library still if you have an application such as one 
 | $helperTextMargin | Top spacing of a helper text. | .5rem |
 | $spacer | Base value to use in spacing utilities, view spacing documentation for details. | .5rem |
 
-There are two ways to use these variables, one option is getting the source code of PrimeFlex from github, compile your own primeflex and importing the css file. Other alternative is importing your own variables to override the defaults if your application can import scss files. Example below overrides breakpoints;
-
-**_overrides.scss**
-
-```scss
-
-$sm:640px;
-$md:720px;
-$lg:960px;
-$xl:1080px;
-
-```
-
 ## Display
-
 
 The display classes use the p-d-{value} format and p-d-{breakpoint}-{value} format for responsive design.
 
